@@ -1,5 +1,10 @@
 {
-  "brand": {},
+  "brand": {
+    "demo-kleur": {
+      "$type": "color",
+      "$value": "#f99900"
+    }
+  },
   "common": {
     "basis": {
       "text": {
@@ -186,7 +191,7 @@
           },
           "color-default": {
             "$type": "color",
-            "$value": "#1B59A4"
+            "$value": "{demo-kleur}"
           },
           "color-hover": {
             "$type": "color",
@@ -3549,13 +3554,9 @@
           }
         },
         "primary-action": {
-          "background-color": {
-            "$type": "color",
-            "$value": "{basis.color.action-1-inverse.bg-default}"
-          },
           "border-color": {
             "$type": "color",
-            "$value": "{basis.color.transparent}"
+            "$value": "{demo-kleur}"
           },
           "color": {
             "$type": "color",
@@ -3837,6 +3838,10 @@
           }
         }
       }
+    },
+    "demo": {
+      "$type": "color",
+      "$value": "{demo-kleur}"
     }
   },
   "components/case-card": {
